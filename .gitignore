@@ -1,0 +1,62 @@
+# Java / Maven
+target/
+!.mvn/wrapper/maven-wrapper.properties
+!**/src/main/**/target/
+**/src/main/**/target/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.gradle
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.settings/
+.classpath
+.project
+.factorypath
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Angular / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/package-lock.json
+frontend/tailwind.config.js.cache
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ai-risk-service/.venv/
+.ai-risk-service/venv/
+.env
+.ai-risk-service/.env
+.backend-core/.env
+.frontend/.env
+.Python
+
+# Environments
+*.env
+!*.env.example
+
+# Test coverage
+coverage/
+*.lcov
+
+# Swagger
+.v3/
+
+# Docker
+.dockerignore
